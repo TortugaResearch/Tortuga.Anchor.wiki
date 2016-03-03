@@ -26,7 +26,7 @@ Tortuga Anchor does all of this, and at a very low cost.
          }
     }
 
-**Anchor Model**
+**Tortuga.Anchor Model**
 
     public class Person : ModelBase     
     { 
