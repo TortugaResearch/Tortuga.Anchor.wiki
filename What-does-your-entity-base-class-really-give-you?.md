@@ -28,7 +28,7 @@ Tortuga Anchor does all of this, and at a very low cost.
 
 **Tortuga.Anchor Model**
 
-    public class Person : ModelBase     
+    public class Person : SimpleModelBase     
     { 
         public string FirstName 
         { 
