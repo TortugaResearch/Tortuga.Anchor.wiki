@@ -5,7 +5,7 @@ Some entity base classes are literally just this.
         public int Id { get; set; }
     }
 
-Besides locking down the name of your primary key (which you probably don't want anyways), that's not very helpful. So what should a base class do for you? Well, he's a short list.
+Besides locking down the name of your primary key (which you probably don't want anyways), that's not very helpful. So what should a base class do for you? Well, here's a short list.
 
 * Validation, both attribute and imperative ([`IDataErrorInfo`](https://msdn.microsoft.com/en-us/library/system.componentmodel.idataerrorinfo(v=vs.110).aspx) / [`INotifyDataErrorInfo`](https://msdn.microsoft.com/en-us/library/system.componentmodel.inotifydataerrorinfo(v=vs.110).aspx))
 * Property change notifications ([`INotifyPropertyChanged`](https://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged(v=vs.110).aspx))
